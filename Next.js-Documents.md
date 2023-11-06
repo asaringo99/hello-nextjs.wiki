@@ -3,3 +3,6 @@
 
 ## Page.tsx
 - https://nextjs.org/docs/app/api-reference/file-conventions/page
+
+## Project Organization and File Colocation
+- https://nextjs.org/docs/app/building-your-application/routing/colocation
