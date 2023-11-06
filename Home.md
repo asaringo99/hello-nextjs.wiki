@@ -1,1 +1,1 @@
-Welcome to the hello-nextjs wiki!
+[JavaScript](https://github.com/asaringo99/hello-nextjs/wiki/JavaScript-Documents)
